@@ -13,3 +13,4 @@ I'm an Electronics and Communication Engineering graduate passionate about Embed
 - 🌱 Continuously learning RTOS, IoT and Advanced Embedded Technologies
 - 📍 Based in Coimbatore, Tamil Nadu, India
 - 💬 Ask me about Embedded C, Microcontrollers, PIC, STM32 and Embedded Systems
+
