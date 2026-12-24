@@ -1,16 +1,27 @@
 ## 👨‍💻 About Me
 
-I'm an Electronics and Communication Engineering graduate passionate about Embedded Systems, Firmware Development, and Microcontroller Programming.
+Hi! I'm **Abilash S**, an aspiring **Embedded Software Engineer** passionate about developing firmware, working with microcontrollers, and building innovative embedded systems.
 
-- 💼 Aspiring Embedded Software Engineer
-- 🎓 B.E. Electronics and Communication Engineering, VSB College of Engineering Technical Campus, Coimbatore (2025)
-- 💻 Hands-on experience in Embedded C, C, C++ and Microcontroller Programming
-- 🔧 Working with PIC16F877A, STM32 and 8051 microcontrollers
-- ⚡ Interested in Firmware Development, Hardware Interfacing and Embedded System Design
-- 🔌 Familiar with UART, I2C, SPI, ADC, Timers and Interrupts
-- 🛠️ Working with MPLAB IDE, Keil µVision and Proteus
-- 🤖 Developing embedded projects involving sensors, automation and industrial monitoring systems
-- 🌱 Continuously learning RTOS, IoT and Advanced Embedded Technologies
-- 📍 Based in Coimbatore, Tamil Nadu, India
-- 💬 Ask me about Embedded C, Microcontrollers, PIC, STM32 and Embedded Systems
+I completed my **B.E. in Electronics and Communication Engineering (ECE)** in 2025. I am interested in low-level programming, hardware-software integration, and real-time embedded applications.
 
+### 🚀 My Profile
+- 🎓 B.E. Electronics and Communication Engineering (2025).
+- 💻 Interested in Embedded Software and Firmware Development.
+- 🔧 Hands-on experience with Embedded C and microcontroller-based projects.
+- ⚡ Exploring hardware interfacing, communication protocols, and debugging.
+- 🛠️ Practicing embedded system design and simulation using Proteus.
+- 📚 Continuously learning new technologies and improving my programming skills.
+- 🎯 Looking forward to contributing to real-world Embedded Systems and IoT projects.
+
+### 💡 Areas of Interest
+- Embedded Software Development
+- Firmware Development
+- Microcontroller Programming
+- Hardware-Software Integration
+- IoT-Based Applications
+- Real-Time Embedded Systems
+
+### 🤝 Career Objective
+To grow as an Embedded Software Engineer by developing efficient, reliable, and optimized firmware solutions while continuously learning and contributing to innovative embedded technology projects.
+
+**"Learn • Build • Innovate"**
