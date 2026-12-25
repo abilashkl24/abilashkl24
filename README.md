@@ -49,14 +49,15 @@ Scanner Electro Lab, Coimbatore | October 2025 – May 2026
 - Identified and resolved PCB and hardware-related faults.
 - Gained practical experience in industrial electronics and hardware debugging.
 
-### 💻 Technical Skills
+### 🛠️ Technical Skills
 
-- **Programming:** C, C++, Embedded C
-- **Microcontrollers:** PIC16F877A, STM32, 8051
-- **Communication Protocols:** UART, I2C, SPI
-- **Embedded Concepts:** GPIO, ADC, Timers, Interrupts
-- **Hardware:** Sensor Interfacing, PCB Troubleshooting, Relay Control
-- **Simulation:** Proteus
+- **Programming Languages:** C, Embedded C, C++
+- **Microcontrollers:** PIC16F877A, 8051, STM32
+- **Embedded Development:** Microcontroller Programming, Firmware Development
+- **Communication Protocols:** UART, I2C, SPI, CAN
+- **Hardware Interfacing:** ADC, GPIO, Timers, Interrupts, Sensors, LCD
+- **Tools & IDEs:** MPLAB X IDE, Keil µVision, STM32CubeIDE, Proteus
+- **Version Control:** Git, GitHub
 
 ### 🔧 Areas of Interest
 
