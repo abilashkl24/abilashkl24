@@ -106,8 +106,8 @@ I am eager to contribute to innovative embedded projects, develop reliable firmw
 
 ### 🤝 Connect With Me
 
-- **LinkedIn:** [Abilash S](https://www.linkedin.com/in/abilash46)
-- **GitHub:** [abilashkl21](https://github.com/abilashkl24)
+- **LinkedIn:** [https://www.linkedin.com/in/abilash46]
+- **GitHub:** [https://github.com/abilashkl24]
 - **Email:** [abilashks2003@gmail.com]
 
 ---
