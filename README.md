@@ -27,62 +27,94 @@
 
 ## 👨‍💻 About Me
 
-Hi! I'm **Abilash S**, an aspiring **Embedded Software Engineer** with a strong interest in firmware development, microcontroller programming, and embedded system design.
+Hi! I'm **Abilash S**, an aspiring **Embedded Software Engineer** passionate about firmware development, microcontroller programming, and embedded system design.
 
-I graduated with a **Bachelor of Engineering in Electronics and Communication Engineering (B.E. ECE) in 2025**. My technical interests focus on developing efficient firmware solutions, understanding microcontroller architectures, and integrating hardware with software to build reliable embedded applications.
+I graduated with a **B.E. in Electronics and Communication Engineering (2025)**. I am interested in developing efficient firmware solutions and integrating hardware with software to build reliable embedded applications.
 
-I enjoy exploring how software interacts with electronic hardware, from writing low-level C programs to interfacing sensors, communication modules, and peripheral devices.
+I also have professional experience as a **Service Engineer in Automation**, gaining practical knowledge of industrial automation systems, PCB troubleshooting, electronic hardware maintenance, and fault identification.
 
 ### 🎓 Education
 - **Degree:** B.E. – Electronics and Communication Engineering
 - **College:** VSB College of Engineering Technical Campus, Coimbatore
 - **Graduation:** 2025
+- **CGPA:** 7.76
 
-### 💻 Technical Background
-- Programming in C, C++, and Embedded C.
-- Microcontroller programming using PIC16F877A, STM32, and 8051.
-- Understanding microcontroller peripherals such as GPIO, ADC, timers, and interrupts.
-- Working with communication protocols including UART, I2C, and SPI.
-- Sensor interfacing and hardware-software integration.
-- Embedded circuit design, simulation, and debugging using Proteus.
+### 💼 Professional Experience
+
+**Service Engineer – Automation**  
+Scanner Electro Lab, Coimbatore | October 2025 – May 2026
+
+- Worked with industrial automation systems and electronic equipment.
+- Performed installation, maintenance, and troubleshooting.
+- Identified and resolved PCB and hardware-related faults.
+- Gained practical experience in industrial electronics and hardware debugging.
+
+### 💻 Technical Skills
+
+- **Programming:** C, C++, Embedded C
+- **Microcontrollers:** PIC16F877A, STM32, 8051
+- **Communication Protocols:** UART, I2C, SPI
+- **Embedded Concepts:** GPIO, ADC, Timers, Interrupts
+- **Hardware:** Sensor Interfacing, PCB Troubleshooting, Relay Control
+- **Simulation:** Proteus
 
 ### 🔧 Areas of Interest
+
 - Embedded Software Development
 - Firmware Development
-- Microcontroller Architecture
-- Real-Time Embedded Systems (RTOS)
+- Microcontroller Programming
+- Real-Time Operating Systems (RTOS)
 - Hardware-Software Integration
-- Industrial Automation and Monitoring Systems
-- Internet of Things (IoT)
+- Industrial Automation
+- IoT Applications
 
-### 🚀 Project Experience
+### 🚀 Featured Project
 
-I enjoy applying my technical knowledge through practical projects that combine embedded programming and electronic hardware.
+**Industrial Monitoring System Using PIC16F877A**
 
-One of my key projects is **Industrial Monitoring System Using PIC16F877A**, which focuses on monitoring temperature, voltage, current, and gas levels using sensors and implementing protection mechanisms through relay and buzzer control.
+**Technologies:** Embedded C | PIC16F877A | Proteus | ADC | UART | I2C
 
-Through project development, I continue to improve my skills in embedded programming, peripheral interfacing, sensor data acquisition, and system-level debugging.
+Developing an embedded-based industrial monitoring and protection system to monitor industrial parameters and detect abnormal operating conditions.
 
-### 📚 Continuous Learning
+**Key Features:**
+- Monitors temperature, voltage, current, and gas levels.
+- Interfaces LM35, ZMPT101B, ACS712, and MQ-2 sensors.
+- Implements ADC-based sensor data acquisition.
+- Performs threshold-based fault detection.
+- Provides load control using relay and buzzer alerts.
+- Displays real-time parameters using a 16×2 LCD.
+- Integrates UART, I2C, EEPROM, and DS3231 RTC.
 
-I believe that learning is an essential part of engineering. I continuously work on strengthening my programming fundamentals and exploring new embedded technologies.
+**Tools:** MPLAB IDE | HI-TECH C | Proteus 8.13
 
-Currently focusing on:
+**Project Status:** In Development
+
+### 📚 Currently Learning
+
 - Advanced C Programming
 - Embedded C and Firmware Development
 - STM32 Microcontroller Programming
 - RTOS Fundamentals
-- Embedded Linux Fundamentals
-- Debugging and Firmware Optimization
+- Embedded Linux
+- Firmware Debugging and Optimization
 
 ### 🎯 Career Objective
 
-My goal is to build a career as an **Embedded Software / Firmware Engineer**, contributing to the development of reliable, efficient, and scalable embedded solutions.
+To build a successful career as an **Embedded Software / Firmware Engineer**, combining my practical experience in industrial automation and electronics troubleshooting with my knowledge of embedded programming.
 
-I am eager to learn from experienced engineers, work on challenging technical projects, and contribute to innovative products in the embedded systems industry.
+I am eager to contribute to innovative embedded projects, develop reliable firmware solutions, and continuously improve my technical skills.
 
-### 💡 My Philosophy
+### 🤝 Connect With Me
 
+- **LinkedIn:** [Abilash S](https://www.linkedin.com/in/abilash46)
+- **GitHub:** [abilashkl21](https://github.com/abilashkl24)
+- **Email:** [abilashks2003@gmail.com]
+
+---
+
+<p align="center">
+  <b>LEARN • BUILD • INNOVATE</b>
+</p>
 I believe in learning through practice, understanding concepts from the fundamentals, and turning ideas into working solutions.
 
 **LEARN • BUILD • INNOVATE**
