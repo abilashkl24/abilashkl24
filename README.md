@@ -1,27 +1,30 @@
+<h1 align="center">Hi 👋, I'm Abilash S</h1>
+
+<h3 align="center">
+  Embedded Software Engineer | Firmware Developer
+</h3>
+
+<p align="center">
+  Passionate about Embedded Systems and Firmware Development.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/abilash46">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/abilashkl21">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
 ## 👨‍💻 About Me
 
-Hi! I'm **Abilash S**, an aspiring **Embedded Software Engineer** passionate about developing firmware, working with microcontrollers, and building innovative embedded systems.
+I'm an aspiring Embedded Software Engineer.
 
-I completed my **B.E. in Electronics and Communication Engineering (ECE)** in 2025. I am interested in low-level programming, hardware-software integration, and real-time embedded applications.
-
-### 🚀 My Profile
-- 🎓 B.E. Electronics and Communication Engineering (2025).
-- 💻 Interested in Embedded Software and Firmware Development.
-- 🔧 Hands-on experience with Embedded C and microcontroller-based projects.
-- ⚡ Exploring hardware interfacing, communication protocols, and debugging.
-- 🛠️ Practicing embedded system design and simulation using Proteus.
-- 📚 Continuously learning new technologies and improving my programming skills.
-- 🎯 Looking forward to contributing to real-world Embedded Systems and IoT projects.
-
-### 💡 Areas of Interest
-- Embedded Software Development
+- Embedded C Programming
+- PIC16F877A
+- STM32
 - Firmware Development
-- Microcontroller Programming
-- Hardware-Software Integration
-- IoT-Based Applications
-- Real-Time Embedded Systems
-
-### 🤝 Career Objective
-To grow as an Embedded Software Engineer by developing efficient, reliable, and optimized firmware solutions while continuously learning and contributing to innovative embedded technology projects.
-
-**"Learn • Build • Innovate"**
+- Hardware and Software Integration
