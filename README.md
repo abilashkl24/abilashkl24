@@ -5,6 +5,10 @@
 </h3>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Embedded+Software+Engineer;Firmware+Developer;Microcontroller+Programming;Hardware+Software+Integration" />
+</p>
+
+<p align="center">
   Passionate about Embedded Systems and Firmware Development.
 </p>
 
